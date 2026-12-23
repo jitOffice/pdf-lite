@@ -3,8 +3,6 @@
   JitPDF Desktop Lite
 </h1>
 
-<p align="center"><strong>完整指南版 · 全部 22 章 · 2026-12-23</strong></p>
-
 <p align="center"><strong>轻量，不止于阅读；智能，不止于编辑。</strong></p>
 
 <p align="center">
