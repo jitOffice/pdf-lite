@@ -1,3 +1,45 @@
+<h1 align="center">
+  <img src="docs/screenshots/logo.png" alt="JitPDF Logo" width="70" valign="middle" />
+  JitPDF Desktop Lite
+</h1>
+
+<p align="center"><strong>完整指南版 · 全部 22 章 · 2026-12-23</strong></p>
+
+<p align="center"><strong>轻量，不止于阅读；智能，不止于编辑。</strong></p>
+
+<p align="center">
+  一款面向个人办公与企业文档处理的轻量化 PDF 桌面工具。<br />
+  集 PDF 阅读、编辑批注、智能截取、离线 OCR、签章、自动目录与 AI 工作台于一体。
+</p>
+
+<p align="center">
+  <a href="https://github.com/jitOffice/pdf-lite">GitHub 仓库</a> ·
+  <a href="#2-安装启动与卸载">安装与快速开始</a> ·
+  <a href="#目录">全部 22 章</a> ·
+  <a href="#17-ai-工作台">AI 工作台</a> ·
+  <a href="#21-功能操作核对清单">功能核对清单</a> ·
+  <a href="docs/user-guide.md">纯文字指南</a> ·
+  <a href="https://github.com/jitOffice/pdf-lite/issues">问题反馈</a>
+</p>
+
+<p align="center">
+  <img alt="Version 0.2.4-Lite" src="https://img.shields.io/badge/Version-0.2.4--Lite-1677ff?style=flat-square" />
+  <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078D4?style=flat-square" />
+  <img alt="Installer approximately 52 MB" src="https://img.shields.io/badge/Installer-~52%20MB-16a34a?style=flat-square" />
+  <img alt="Offline OCR" src="https://img.shields.io/badge/OCR-Offline-0d9488?style=flat-square" />
+  <img alt="Optional AI" src="https://img.shields.io/badge/AI-Optional-7c3aed?style=flat-square" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/editor.png" alt="JitPDF Desktop Lite 专业 PDF 编辑界面" width="100%" />
+</p>
+<p align="center"><sub>真实桌面界面：Ribbon 工具栏、独立文档标签、页面导航与沉浸式阅读工作区。</sub></p>
+
+
+> **完整图文版使用指南**：以下完整保留 2026 年 12 月 21 日版使用指南的所有章节、操作步骤、预期结果、限制及核对清单，并在对应功能处配上真实桌面版截图。示例文档与印章仅用于功能演示，不代表机构授权或签发。
+
+---
+
 # JitPDF Desktop Lite 产品功能使用指南
 
 **产品版本：0.2.4-Lite（Windows x64）**  
@@ -150,6 +192,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 | 右侧面板 | 工具预设、对象属性、OCR/搜索/截取/AI 等操作 |
 | 底部状态栏 | 当前页、缩放比例、适应页面/宽度、全屏等 |
 | 设置 | 主题色、AI 配置、本地诊断和清理缓存 |
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/home.png" alt="桌面版首页与最近打开记录" width="100%" /></p>
+<p align="center"><sub>首页显示版本号，并提供本地 PDF、远程 PDF、新建与最近打开入口。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 3.2 功能选项卡速查
 
@@ -308,6 +355,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 
 **预期结果：** 标记根据实际文字位置绘制，不是任意放置的矩形。多个文字行按文字几何位置呈现。选择对象后可以进行支持的属性调整和删除。文字标记不会物理删除原文；删除线只表示审阅意见。
 
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/annotations.png" alt="文字标记和批注属性设置" width="100%" /></p>
+<p align="center"><sub>真实标记与文本框示例；右侧可调整可用对象属性。</sub></p>
+<!-- READMe screenshot: end -->
+
 ### 6.2 覆盖式文本
 
 场景：在原有“2025 年”上显示“2026 年”，或用新的可视内容覆盖某处文字。
@@ -424,6 +476,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 
 **签章声明：** 仅使用本人或经授权的签名、印章图片，不得将其视为具有数字证书验证能力的电子签名。
 
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/text-anchor.png" alt="文字锚点图片签章与属性编辑" width="100%" /></p>
+<p align="center"><sub>功能演示：图片按目标文字位置放置，可调整位置、尺寸与偏移。示例印章不具有真实签发或授权效力。</sub></p>
+<!-- READMe screenshot: end -->
+
 ---
 
 ## 8. 水印、骑缝章与印章管理
@@ -438,6 +495,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 6. 点击“添加水印”，逐页抽查效果。
 
 **预期结果：** 所选页面出现水印；其他页面不受本次操作影响。水印应尽可能不遮挡正文。
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/watermark.png" alt="文字平铺水印与属性设置" width="100%" /></p>
+<p align="center"><sub>文字、字体、透明度、旋转角度及平铺间距可按需求设置。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 8.2 图片水印
 
@@ -460,6 +522,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 6. 保存或导出。
 
 **预期结果：** 印章按所选页面拆分，沿指定页面边缘呈现对应片段。打印前重点核对边缘内容、纸张方向与打印机是否裁切。
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/across-seal.png" alt="骑缝章多页边缘图像示例" width="100%" /></p>
+<p align="center"><sub>页面边缘的骑缝章片段及属性面板。仅为软件功能演示。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 8.5 印章管理与修改
 
@@ -567,6 +634,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 - 每个跨越页输出各自实际选区，尽量保留原始 PDF 文本、图像、矢量及排版。
 - 区域截取过程中还会尝试保存内容素材，供后续复用；素材保存和新文档打开分别检查。
 - 原文档发生删除、排序等结构变更时，原选区可能失效，需要重新框选。
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/smart-extraction.png" alt="区域框选截取与页面预览" width="100%" /></p>
+<p align="center"><sub>选区、涉及页数、实际尺寸及预览同屏显示。截图示范单页区域截取。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 10.3 按文字锚点截取（开始标识 / 结束标识）
 
@@ -735,6 +807,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 
 也可以在页面没有可选文字层的提示中选择“识别当前页”。
 
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/ocr.png" alt="OCR 文字识别完成" width="100%" /></p>
+<p align="center"><sub>真实识别示例：当前页识别完成，显示可选文字单元数。</sub></p>
+<!-- READMe screenshot: end -->
+
 ### 13.3 识别后的使用场景
 
 - 复制扫描合同中的条款。
@@ -800,6 +877,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 
 **注意：** 新目录会改变真实页码。应区分目录显示页号和 PDF 实际物理页码；原始页面被删除后，目录可能提示目标缺失，需要重新确认。
 
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/table-of-contents.png" alt="自动生成目录与条目编辑" width="100%" /></p>
+<p align="center"><sub>已生成的多级目录页与右侧识别范围、条目、目标页及显示页码设置。</sub></p>
+<!-- READMe screenshot: end -->
+
 ### 14.5 编辑已有目录或导入外部目录
 
 - 重新进入自动目录面板，选择已有 JitPDF 目录进行编辑。
@@ -836,6 +918,11 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 6. 关闭并重新打开该副本，验证密码和所需权限。
 
 **安全建议：** 保留未加密源文件的受控备份，密码通过安全方式保管。不要在不可信聊天、截图中泄露密码。
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/encryption.png" alt="设置 PDF 打开密码与权限" width="100%" /></p>
+<p align="center"><sub>加密导出前可设置打开密码、可选所有者密码及允许操作。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 15.3 解密文档
 
@@ -993,6 +1080,11 @@ AI 工作台提供以下 11 项功能，部分功能在“更多功能”中展�
 | 更多功能 | 自动化工作流 | 自然语言规划与经授权的工具步骤执行 |
 
 智能助手用于文档对话；需要执行文档处理任务，进入“更多功能”中的相应专业功能或自动化工作流。普通文档问答不会自动修改 PDF。
+
+<!-- READMe screenshot: begin -->
+<p align="center"><img src="docs/screenshots/ai-workbench.png" alt="AI 工作台与文档对话" width="100%" /></p>
+<p align="center"><sub>正文与 AI 工作台并排展示，支持选择分析范围、新建对话和追问。</sub></p>
+<!-- READMe screenshot: end -->
 
 ### 17.4 智能助手：文档对话
 
@@ -1457,3 +1549,17 @@ AI 工作台提供以下 11 项功能，部分功能在“更多功能”中展�
 ---
 
 **文档结束**
+
+
+---
+
+## 项目与反馈
+
+- [JitPDF Desktop Lite GitHub 仓库](https://github.com/jitOffice/pdf-lite)
+- [问题反馈](https://github.com/jitOffice/pdf-lite/issues)
+- [原始纯文字使用指南](docs/user-guide.md)
+
+Lite 桌面宿主基于 Tauri 2 / Rust 与 Windows WebView2，复用 JitPDF PDF 编辑界面及核心模块；OCR 资源本地运行，AI 插件按需接入。源码与安装软件的实际开放范围、使用许可及发布状态以仓库正式说明为准。
+
+<p align="center"><strong>JitPDF Desktop Lite</strong></p>
+<p align="center">轻量阅读 · 精准处理 · 智能办公</p>
