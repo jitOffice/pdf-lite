@@ -3,8 +3,6 @@
   JitPDF Desktop Lite
 </h1>
 
-<p align="center"><strong>完整指南版 · 全部 22 章 · 2026-12-23</strong></p>
-
 <p align="center"><strong>轻量，不止于阅读；智能，不止于编辑。</strong></p>
 
 <p align="center">
@@ -15,10 +13,8 @@
 <p align="center">
   <a href="https://github.com/jitOffice/pdf-lite">GitHub 仓库</a> ·
   <a href="#2-安装启动与卸载">安装与快速开始</a> ·
-  <a href="#目录">全部 22 章</a> ·
   <a href="#17-ai-工作台">AI 工作台</a> ·
   <a href="#21-功能操作核对清单">功能核对清单</a> ·
-  <a href="docs/user-guide.md">纯文字指南</a> ·
   <a href="https://github.com/jitOffice/pdf-lite/issues">问题反馈</a>
 </p>
 
@@ -34,9 +30,6 @@
   <img src="docs/screenshots/editor.png" alt="JitPDF Desktop Lite 专业 PDF 编辑界面" width="100%" />
 </p>
 <p align="center"><sub>真实桌面界面：Ribbon 工具栏、独立文档标签、页面导航与沉浸式阅读工作区。</sub></p>
-
-
-> **完整图文版使用指南**：以下完整保留 2026 年 12 月 21 日版使用指南的所有章节、操作步骤、预期结果、限制及核对清单，并在对应功能处配上真实桌面版截图。示例文档与印章仅用于功能演示，不代表机构授权或签发。
 
 ---
 
