@@ -12,6 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/jitOffice/pdf-lite">GitHub 仓库</a> ·
+  <a href="#下载">下载桌面版</a> ·
   <a href="#2-安装启动与卸载">安装与快速开始</a> ·
   <a href="#17-ai-工作台">AI 工作台</a> ·
   <a href="#21-功能操作核对清单">功能核对清单</a> ·
@@ -21,6 +22,7 @@
 <p align="center">
   <img alt="Version 0.2.4-Lite" src="https://img.shields.io/badge/Version-0.2.4--Lite-1677ff?style=flat-square" />
   <img alt="Windows x64" src="https://img.shields.io/badge/Platform-Windows%20x64-0078D4?style=flat-square" />
+  <img alt="macOS" src="https://img.shields.io/badge/Platform-macOS-000000?style=flat-square" />
   <img alt="Installer approximately 52 MB" src="https://img.shields.io/badge/Installer-~52%20MB-16a34a?style=flat-square" />
   <img alt="Offline OCR" src="https://img.shields.io/badge/OCR-Offline-0d9488?style=flat-square" />
   <img alt="Optional AI" src="https://img.shields.io/badge/AI-Optional-7c3aed?style=flat-square" />
@@ -106,15 +108,28 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 | --- | --- |
 | 产品名称 | JitPDF Desktop Lite |
 | 当前产品版本 | 0.2.4-Lite |
-| 安装文件 | `JitPDF-Desktop-Lite-0.2.4-windows-x64-setup.exe` |
+| 安装文件 | Windows：`JitPDF -Lite0.2.4_x64.exe`；macOS：`JitPDF-Lite-0.2.4-macOS.dmg` |
 | 安装包大小 | 约 52 MB（51,993,514 字节，低于 60 MB） |
-| 当前支持的安装平台 | Windows x64 |
+| 当前支持的安装平台 | Windows x64、macOS |
 | 运行环境 | Microsoft Edge WebView2 Runtime |
 | 本地功能 | PDF 阅读、编辑批注、签章、页面处理、截取、OCR、目录、保存和导出 |
 | 网络功能 | 打开公网 PDF、配置并使用 AI 工作台 |
 | 资料与配置 | 存储在本机；重要 PDF 请另行保存和备份 |
 
 安装包体积不代表实际安装占用大小，复杂或大型 PDF 的运行资源占用取决于页面数量、图像分辨率及同时开启的文档数量。
+
+---
+
+## 下载
+
+JitPDF Desktop Lite 当前提供 Windows x64 与 macOS 两个桌面版本（0.2.4-Lite）。国内用户推荐从官网高速下载，海外用户可直接从本 GitHub 仓库下载对应安装文件。
+
+| 平台 | 国内官网下载 | GitHub 仓库直接下载 |
+| --- | --- | --- |
+| Windows x64 | [JitPDF -Lite0.2.4_x64.exe](https://jitword.com/jitpdf/JitPDF%20-Lite0.2.4_x64.exe) | [JitPDF -Lite0.2.4_x64.exe](https://github.com/jitOffice/pdf-lite/blob/main/JitPDF%20-Lite0.2.4_x64.exe?raw=true) |
+| macOS | [JitPDF-Lite-0.2.4-macOS.dmg](https://jitword.com/jitpdf/JitPDF-Lite-0.2.4-macOS.dmg) | [JitPDF-Lite-0.2.4-macOS.dmg](https://github.com/jitOffice/pdf-lite/blob/main/JitPDF-Lite-0.2.4-macOS.dmg?raw=true) |
+
+> **下载提示：** 请认准 0.2.4-Lite 版本，并确认文件来源可信后再安装。GitHub 直链若下载较慢，可前往 [GitHub 仓库 Release/Files](https://github.com/jitOffice/pdf-lite) 页面获取。
 
 ---
 
@@ -129,7 +144,7 @@ JitPDF Desktop Lite 是一款安装在 Windows 电脑上的轻量化 PDF 阅读�
 
 ### 2.2 安装 JitPDF
 
-1. 获取安装文件 `JitPDF-Desktop-Lite-0.2.4-windows-x64-setup.exe`。
+1. 获取安装文件（详见上方[下载](#下载)章节），Windows 对应 `JitPDF -Lite0.2.4_x64.exe`，macOS 对应 `JitPDF-Lite-0.2.4-macOS.dmg`。
 2. 确认文件来源可信，双击安装文件，按安装向导操作。
 3. 默认安装目录为当前 Windows 用户的 `%LOCALAPPDATA%\Programs\JitPDF Desktop Lite`，向导可按实际提示选择位置。
 4. 如果安装器提示缺少 WebView2，允许可信的官方运行时安装流程；若运行时安装失败，先安装 Microsoft 官方 Evergreen Runtime，再重新执行安装。
